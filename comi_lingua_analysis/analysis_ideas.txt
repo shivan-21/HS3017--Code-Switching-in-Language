@@ -1,0 +1,34 @@
+1. Code-Mixing Index (CMI) | (ues lid file)
+The Code-Mixing Index (CMI) is a metric used to quantify the amount of code-switching in a text. A higher CMI indicates more frequent code-switching.
+Use the LID (Language detection) dataset. 
+
+
+2. Part-of-Speech (POS) Analysis| (use pos file)
+analyze which grammatical categories (nouns, verbs, adjectives, etc.) are most frequently code-switched
+Which types of words are more switched, ex. nouns a lot but prepositions few only
+Approach:
+a. Count POS tags for each language: Create a frequency distribution of POS tags for both English and Hindi words.
+b. Identify code-switched words and their POS tags: For each sentence, identify the words that are in a different language from the majority language of that sentence. Then, get the POS tags for these code-switched words.
+c. Visualize the results: A bar chart showing the frequency of different POS tags for code-switched words would be very effective.
+
+
+3. Named-Entity Recognition (NER) Analysis | USe NER file
+you can investigate the relationship between named entities (like person names, locations, and organizations) and code-switching.
+Are named entities more likely to be in English? You can check if words tagged as named entities are disproportionately in English within a predominantly Hindi sentence. This is often the case, especially with company and product names.
+Analyze the language of entities: For each entity type (PERSON, LOCATION, ORGANIZATION), calculate the percentage of times it appears in English versus Hindi
+
+
+Qualatative Analysis: 
+1. Sociolinguistic Analysis
+Code-switching is deeply rooted in social context. Consider the following:
+a .Domain of language use: The data seems to be from news articles. Are there specific topics (e.g., technology, entertainment, politics) where code-switching is more prevalent?
+b. Audience: Who is the target audience of these news articles? The language used is often tailored to the perceived linguistic abilities and preferences of the audience.
+c. Prestige and Language Attitudes: In some contexts, using English words can be seen as more prestigious or modern. This might influence why certain words are switched.
+
+2. Discourse-Pragmatic Analysis
+This involves a close reading of the text to understand the function of code-switching in the conversation. 
+a. Is the switch for emphasis? Sometimes a switch to another language is used to make a point more forcefully.
+b. it due to a lexical gap? Is there no easy equivalent for the English word in Hindi? This is common with technical terms.
+c. Is it for quoting someone? Code-switching is often used when reporting what someone said in another language.
+d. Does it signal a change in tone? A switch in language can indicate a shift from a formal to an informal register, or vice-versa.
+
